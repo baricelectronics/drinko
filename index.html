@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-database.js"></script>
+	<title>DRINKO</title>	
+	<link rel="icon" href="drinko.ico" type="image">
+	<link rel="stylesheet" href="style.css">
+	
+</head>
+<body>
+	
+	<div class="container">
+		<h1>DRINKO</h1>
+		<h4>GENERIRAJ SLUČAJNI 'DRINKO' PAR 🥂</h4>
+		<div class="form">
+			<input type="number" min="1" max="2" value="1" class="qty">
+			<button onclick="nameQty()">GENERIRAJ</button>
+		</div>
+		<div class="nameBox">
+			<span class="nameList">
+			ODABERI BROJ PAROVA, ZATIM PRITISNI GUMB GENERIRAJ
+			</span>
+		</div>
+			<h4>UNESI SUDIONIKE IGRE 🙋🏽‍♂️ 🙋🏽‍♀️</h4>
+			<div class="formum">
+				<input type="text" placeholder="Ime osobe" class="peo" id="mys">
+				<button id="mybutton" onclick="nameU()">UNESI</button>
+				<button id="mybutton1" onclick="nameB()">BRIŠI</button>
+			</div>
+			<div class="nameBix">
+				<span class="nameT">
+					
+				</span>
+			</div>
+			
+			<p class="author">- Created by <a href="https://hajduk.hr/">BaricTechnology</a> 🎷 -</p>
+	<script src="app.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,155 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+*:before,
+*:after{
+	box-sizing: border-box;
+}
+*{
+	margin: 0;
+	padding: 0;
+	position: relative;
+	box-sizing: border-box;
+}
+body{
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    background: #353800;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Poppins', sans-serif;
+    padding: 1rem;
+}
+.container{
+    width: calc(768px - 1rem);
+    background: #878117;
+    color: #fff;
+    padding: 16px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px #000000;
+}
+.container h1{
+    font-weight: 600;
+    font-size: 2.5rem;
+    text-align: center;
+    font-weight: bold;
+    color: #353800d5;
+}
+.container h4{
+    font-weight: 400;
+    font-size: 1.5rem;
+    text-align: center;
+    font-weight: bold;
+    color: #000000;
+    margin: 2rem 0;
+}
+.container .form{
+    position: relative;
+    width: 100%;
+    margin: 2rem 0;
+}
+.container .formum{
+    position: relative;
+    width: 100%;
+    margin: 2rem 0;
+}
+.container .form input{
+    width: 100%;
+    background: #ffffff;
+    border: none;
+    outline: none;
+    padding: 15px 145px 15px 12px;
+    border-radius: 10px;
+    color: #000000;
+    font-size: 1.2rem;
+}
+.container .formum input{
+    width: 100%;
+    background: #ffffff;
+    border: none;
+    outline: none;
+    padding: 15px 145px 15px 12px;
+    border-radius: 10px;
+    color: #000000;
+    font-size: 1.2rem;
+}
+.container .form button{
+    position: absolute;
+    padding: 12px;
+    border-radius: 10px;
+    font-size: 1.2rem;
+    color: #fff;
+    border: none;
+    outline: none;
+    background: #000000;
+    right: 3px;
+    top: 3px;
+    cursor: pointer;
+}
+
+.container .formum #mybutton{
+    position: absolute;
+    padding: 12px;
+    border-radius: 10px;
+    font-size: 1.2rem;
+    color: #fff;
+    border: none;
+    outline: none;
+    background: #000000;
+    right: 80px;
+    top: 3px;
+    cursor: pointer;
+}
+.container .formum #mybutton1{
+    position: absolute;
+    padding: 12px;
+    border-radius: 10px;
+    font-size: 1.2rem;
+    color: #fff;
+    border: none;
+    outline: none;
+    background: #000000;
+    right: 3px;
+    top: 3px;
+    cursor: pointer;
+}
+.container .nameBox{
+    position: relative;
+    background: #ffffff;
+    border-radius: 10px;
+    padding: 12px;
+    width: 100%;
+    color: #000000;
+}
+.container .nameBix{
+    position: relative;
+    background: #ffffff;
+    border-radius: 10px;
+    padding: 12px;
+    width: 100%;
+    color: #000000
+}
+.container .nameBox span{
+    font-size: 1.2rem;
+    font-weight: 500;
+    font-size: 17px;
+    text-transform: capitalize;
+    letter-spacing: .3px;
+}
+.container .nameBix span{
+    font-size: 1.2rem;
+    font-weight: 500;
+    font-size: 17px;
+    text-transform: capitalize;
+    letter-spacing: .3px;
+}
+.author {
+    font-size: 14px;
+    font-weight: bold;
+    text-align: center;
+  }
+  
+  .author a {
+    color: rgb(72, 72, 253);
+    text-decoration: none;
+  }
